@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jasmine Barba | Product, Operations &amp; Engineering</title>
+<meta name="description" content="Jasmine Barba studies electrical engineering at UC Irvine. Product and operations at SRND AI, pulsar research at Cornell and satellite ground systems at NOAA in summer 2027.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#111927;background:#fafbfc;font:1rem/1.55 Arial,Helvetica,sans-serif}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}a:hover{color:#164ffe}header,main,footer{max-width:1380px;margin:auto;padding-inline:6vw}header,nav,footer,.links,.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:2rem}header{height:88px;border-bottom:1px solid #dce0e6}nav a,header>a,footer a{text-decoration:none;font-size:.94rem}header>a{font:italic bold 2.1rem Georgia;letter-spacing:-.1em}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:'Times New Roman',serif;font-weight:400;line-height:1;letter-spacing:-.055em}h1{font-size:clamp(5.6rem,9.9vw,10rem);line-height:.87;margin:25px 0 31px}h1 span{color:#244ee9}h2{font-size:clamp(3rem,5vw,5rem)}h3{font-size:clamp(2.4rem,3.5vw,4rem);margin:18px 0 24px}p{max-width:51ch;color:#424d5b;font-size:1.12rem}.hero{display:grid;grid-template-columns:48% 52%;align-items:center;min-height:clamp(610px,48vw,790px);padding:4vw 0}.hero p{max-width:39ch;font-size:clamp(1.1rem,1.42vw,1.42rem)}.label{font: .81rem/1.5 monospace;letter-spacing:.09em;text-transform:uppercase;color:#2047ce}.links{justify-content:flex-start;margin-top:32px}.primary{background:#173fe0;color:white;text-decoration:none;padding:13px 23px;border-radius:40px}.primary:hover{background:#102994;color:white}figure{margin:0;position:relative}canvas{width:100%;display:block;aspect-ratio:1.14}figcaption{font:.78rem monospace;color:#52627c;text-align:center;letter-spacing:.06em}section{scroll-margin-top:30px}.sectionhead{border-block:1px solid #cbd2df;padding:30px 0}.sectionhead a,.links a,article a{font-size:1rem}article{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;padding:64px 0;border-bottom:1px solid #cbd2df}article p+p{margin-top:16px}details{margin:24px 0}summary{cursor:pointer;color:#2047ce;width:fit-content}details p{padding:12px 0;font-size:1rem}.plot{background:#eaf0ff;padding:clamp(24px,4vw,65px);color:#123493}.plot b{display:block;font-size:2rem;font-weight:400;letter-spacing:-.05em}.plot small{font-size:.9rem}.bar{background:#cfdafa;height:12px;margin:10px 0 24px}.bar i{display:block;background:#224fee;height:100%}.plot strong{display:block;font-size:1.1rem;margin-bottom:24px}.dark{background:#101d3c;color:#dbebff}.packets{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:26px 0}.packets i{aspect-ratio:1;background:#719cff}.packets i:nth-child(n+11){background:#b4d8ff}.packets i:nth-child(n+21){background:#70dfd8}.about{display:grid;grid-template-columns:1fr 1.3fr;gap:5%;padding:80px 0}.about p{margin-bottom:18px}footer{padding-block:34px;border-top:1px solid #cbd2df}footer nav{gap:22px}
+@media(max-width:760px){header{height:70px}nav,.links{gap:18px}nav a{font-size:.89rem}.hero,article,.about{display:flex;flex-direction:column;align-items:stretch;gap:36px;padding:44px 0}.hero{gap:12px}h1{font-size:clamp(4.9rem,18vw,7rem)}h1 br{display:none}h1 span{display:block}figure{max-width:460px;width:100%;margin:auto}.sectionhead{align-items:baseline;flex-wrap:wrap;gap:18px}.sectionhead h2{font-size:2.7rem}article .plot{order:2}.label{font-size:.76rem}footer{flex-wrap:wrap;gap:12px}p{font-size:1.05rem}}
+@media(max-width:370px){header nav{gap:10px}header{gap:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.portrait{width:100%;max-width:400px;height:auto;justify-self:center;border-radius:8px}.about{align-items:center;gap:clamp(32px,6vw,90px)}.about h2{margin-bottom:26px}.about .links{flex-wrap:wrap;gap:20px}.hero .links{flex-wrap:wrap}.example{background:#eef2ff;padding:clamp(22px,3vw,44px);color:#152c67}.example h4{font:normal clamp(1.9rem,2.6vw,2.7rem)/1.04 Georgia,serif;letter-spacing:-.04em;margin:16px 0}.example p,.output span{font-size:1rem}.example fieldset{padding:0;margin:22px 0 18px;border:0}.example legend{padding:0;font-size:.92rem;margin-bottom:8px}.choices{display:flex;gap:8px}.choices button{font:1rem monospace;cursor:pointer;flex:1;border:1px solid #a3b6ec;color:#153689;background:white;padding:12px;border-radius:6px}.choices button[aria-pressed=true]{color:white;background:#173fe0;border-color:#173fe0}.output{border-top:1px solid #bac9ef;padding-top:16px;min-height:105px}.output b{display:block;font-size:1.25rem;margin-bottom:4px}.output span{color:#344666}
+body{background:#fcfcfa;color:#161e2c}
+header{height:78px}header>a{font-size:2.35rem;color:#183ed0}
+.hero{grid-template-columns:55% 45%;min-height:0;padding:clamp(52px,5.6vw,94px) 0;overflow:visible}
+.hero h1{font-size:clamp(5rem,8.25vw,8.4rem);line-height:1.03;letter-spacing:-.07em;margin:12px 0 24px}
+.hero h1 span{display:inline}.hero p{font-size:clamp(1.1rem,1.4vw,1.32rem);line-height:1.5;max-width:42ch;color:#303a49}
+.hero p+p{margin-top:18px}.hero .intro{padding-right:6%;position:relative;z-index:1}
+.hero figure{position:relative;display:grid;place-items:center;isolation:isolate}
+.hero img{width:77%;max-width:435px;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 64%;border-radius:50% 50% 5px 5px / 40% 40% 5px 5px;display:block}
+.hero canvas{position:absolute;z-index:-1;width:122%;top:-6%;left:-11%;transform:rotate(-11deg);opacity:.84;pointer-events:none}
+body{overflow-x:clip}.hero .label{font-size:.86rem;color:#1942d9}
+.timeline{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding:52px 0;border-top:1px solid #acb6c9}
+.timeline h2{font-size:clamp(2.6rem,4vw,4rem)}.timeline h3{font:600 1.28rem/1.35 Arial;letter-spacing:-.025em;margin:5px 0 10px}.timeline p{font-size:1.06rem;max-width:67ch}
+.entry+.entry{margin-top:25px;border-top:1px solid #d2d7df;padding-top:25px}.entry .label{letter-spacing:.055em}
+.articlelink{color:#153cc8}article{grid-template-columns:1fr 1fr;gap:6%}.example{padding:clamp(24px,3vw,44px)}
+.about{border-top:none;align-items:start;grid-template-columns:1fr 2fr;padding:56px 0;gap:5%}.about p{max-width:65ch}
+@media(max-width:760px){.hero{display:flex;gap:42px;padding:38px 0 44px}.hero .intro{padding:0}.hero .label{font-size:.74rem}.hero h1{font-size:clamp(2.95rem,13.6vw,5.9rem);margin:14px 0 20px}.hero p{max-width:100%}.hero figure{max-width:390px}.hero img{width:76%}.hero canvas{width:112%;left:-6%}.timeline,.about{display:flex;flex-direction:column;gap:25px;padding:40px 0}.about h2{margin:0}.hero .links{gap:18px;margin-top:24px}.hero .links a{font-size:.94rem}.primary{padding:12px 17px}header nav{gap:14px}header{gap:12px}nav a{font-size:.85rem}.example{order:2}}
+@media(max-width:390px){header nav{gap:10px}header nav a{font-size:.8rem}.hero .links{gap:14px}.hero .links a{font-size:.86rem}}
+</style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
+<body id="top"><header><a href="#top" aria-label="Jasmine Barba home">JB</a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a></nav></header>
+<main><section class="hero"><div class="intro"><div class="label">Engineering · Product · Operations</div><h1>Jasmine <span>Barba</span></h1>
+<p>I study electrical engineering at UC Irvine. I’m at my best when I can dig into a technical question, explain what I found, and help a team decide what to do next.</p>
+<p>At SRND AI, I test AI workflows and turn customer feedback into product recommendations. At Cornell, I used Python to investigate what was changing the radio signals we received from pulsars.</p>
+<div class="links"><a class="primary" href="#work">Explore projects</a><a href="Jasmine_Barba_Resume.pdf" download>Download résumé</a></div></div>
+<figure><canvas width="1600" height="1400" aria-hidden="true"></canvas><img src="headshot.webp" alt="Jasmine Barba" width="1086" height="1448"></figure></section>
+<section id="experience" class="timeline"><h2>Experience</h2><div>
+<div class="entry"><div class="label">SRND AI · July 2026 – Present</div><h3>Product &amp; Operations Intern</h3><p>I investigate usability issues, compare competing products, and prototype changes. I explain the trade-offs to our leadership team and write customer-facing updates about new features.</p></div>
+<div class="entry"><div class="label">NOAA · Summer 2027 · Upcoming</div><h3>Hollings Scholar</h3><p>I’ll work with the satellite ground systems team. I proposed adding a small software model of an antenna service to my internship project, and the team included it in the plan.</p></div>
+<div class="entry"><div class="label">Santa Barbara Police Department · 2024 – 2026</div><h3>Strategic Operations Intern</h3><p>I coordinated events with local businesses and community partners and contributed to digital outreach that drew more than 697,000 views in 90 days.</p></div>
+</div></section>
+<section id="work"><div class="sectionhead"><h2>Selected projects</h2><a href="https://github.com/jasminebarba">GitHub</a></div><article><div><div class="label">Cornell University · NANOGrav · 2026</div><h3>How much did distance explain?</h3><p>As a research fellow at Cornell, I built a Python pipeline to compare 15 years of NANOGrav pulsar observations with maps of interstellar dust.</p><p>Pulsars behind more dust appeared to have noisier dispersion measurements. Once I accounted for distance, the correlation fell from 0.39 to about 0.10. That left little evidence for an independent link in this sample.</p><details><summary>Why distance mattered</summary><p>Light from a more distant pulsar travels through more interstellar material. Distance could influence both measurements. I used partial correlation to see how much of the relationship remained after accounting for that shared factor.</p></details><a href="https://github.com/jasminebarba/pulsar-dm-noise-analysis">See the analysis and plots</a></div>
+<div class="plot"><strong>Dust reddening and dispersion noise</strong><small>Before controlling for distance</small><b>0.39</b><div class="bar"><i style="width:39%"></i></div><small>After controlling for distance</small><b>≈ 0.10</b><div class="bar"><i style="width:10%"></i></div><small>Positive correlations shown on a 0–1 scale</small></div></article>
+<article><div class="example"><div class="label">Interactive demo · Simulated data</div><h4>What should the dashboard show?</h4><p>MAVLink uses −1 for an unavailable battery estimate. Try switching between −1 and 0.</p>
+<fieldset><legend>Try a simulated reading</legend><div class="choices"><button aria-pressed="true" data-reading="-1">−1</button><button aria-pressed="false" data-reading="0">0</button><button aria-pressed="false" data-reading="55">55</button></div></fieldset>
+<div class="output" aria-live="polite"><b id="display">Battery unknown</b><span id="explain">Count this as missing. Leave it out of the minimum.</span></div></div><div><div class="label">UC Irvine · EECS 195 · 2026</div><h3>When zero and unknown look the same</h3><p>An empty battery and a missing reading call for different responses. A dashboard that displays both as 0% makes them impossible to tell apart.</p><p>I handled the Orange Pi setup and telemetry software for our team. My Python simulation checks that all 30 MAVLink packets arrive unchanged and in order. A separate test makes sure a missing reading never counts as an empty battery.</p><details><summary>How I tested it</summary><p>I sent ten sets of heartbeat, position and battery messages through a local UDP relay. The tests compare each frame byte for byte and check sequence numbers. All eight tests passed in GitHub Actions. This was a software simulation.</p></details><a href="https://github.com/jasminebarba/EECS195-Drone-AI">See the code and tests</a></div></article></section>
+<section class="about" id="about"><h2>About me</h2><div><p>I’m passionate about education outreach. In my free time, I love spending time with my dog, playing guitar, and writing and singing my own songs.</p><div class="links"><a class="primary" href="https://www.linkedin.com/in/jasminebarba">Connect on LinkedIn</a><a href="Jasmine_Barba_Resume.pdf" download>Résumé (PDF)</a></div></div></section></main>
+<footer><span>Jasmine Barba</span><nav><a href="https://github.com/jasminebarba">GitHub</a><a href="#top">Back to top</a></nav></footer><script>
+const states = {
+ '-1': ['Battery unknown', 'Count this as missing. Leave it out of the minimum.'],
+ '0': ['Battery 0%', 'Keep zero in the calculation. The battery is reporting empty.'],
+ '55': ['Battery 55%', 'Include this reading when calculating the lowest reported charge.']
+}
+const options = document.querySelectorAll('[data-reading]')
+options.forEach(button => button.addEventListener('click', () => {
+ options.forEach(option => option.setAttribute('aria-pressed',String(option === button)))
+ const [label, explanation] = states[button.dataset.reading]
+ document.getElementById('display').textContent = label
+ document.getElementById('explain').textContent = explanation
+}))
+const c=document.querySelector('canvas'),ctx=c.getContext('2d')
+ctx.scale(2,2);ctx.translate(400,350);ctx.rotate(-.19);ctx.scale(.93,.93)
+const bell=x=>Math.exp(-x*x),sin=Math.sin
+for(let j=0;j<112;j++){
+ const t=j/111,y=(t-.5)*414
+ ctx.beginPath()
+ for(let i=-310;i<=310;i++){
+ const x=i+y*.29, u=i+37*sin(t*6)+13*sin(t*19)
+ const envelope=bell(i/186)*Math.pow(sin(t*Math.PI),.58)
+ const pulse=198*bell(u/58)+88*bell((u-113)/44)+56*bell((u+135)/31)
+ const noise=18*sin(i*.057+t*17)+10*sin(i*.114-t*22)+6*sin(i*.23+t*48)+3*sin(i*.39-t*59)
+ const h=y+65-envelope*(pulse+noise+28*sin(i*.029+t*16))+14*sin(i*.016+t*5)
+ ctx.lineTo(x,h)
+ }
+ ctx.strokeStyle='hsl('+(221+9*t)+' 90% '+(54-16*t)+'%)';ctx.lineWidth=1.35;ctx.stroke()
+}
+</script></body></html>
