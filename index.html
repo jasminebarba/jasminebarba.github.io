@@ -24,23 +24,125 @@ body{overflow-x:clip}.hero .label{font-size:.86rem;color:#1942d9}
 .about{border-top:none;align-items:start;grid-template-columns:1fr 2fr;padding:56px 0;gap:5%}.about p{max-width:65ch}
 @media(max-width:760px){.hero{display:flex;gap:42px;padding:38px 0 44px}.hero .intro{padding:0}.hero .label{font-size:.74rem}.hero h1{font-size:clamp(2.95rem,13.6vw,5.9rem);margin:14px 0 20px}.hero p{max-width:100%}.hero figure{max-width:390px}.hero .frame{width:76%}.hero canvas{width:112%;left:-6%}.timeline,.about{display:flex;flex-direction:column;gap:25px;padding:40px 0}.about h2{margin:0}.hero .links{gap:18px;margin-top:24px}.hero .links a{font-size:.94rem}.primary{padding:12px 17px}header nav{gap:14px}header{gap:12px}nav a{font-size:.85rem}.example{order:2}}
 @media(max-width:390px){header nav{gap:10px}header nav a{font-size:.8rem}.hero .links{gap:14px}.hero .links a{font-size:.86rem}}
-.hero .frame svg{display:block;width:100%;height:auto;overflow:hidden}</style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
-<body id="top"><header><a href="#top" aria-label="Jasmine Barba home">JB</a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a></nav></header>
+.hero .frame svg{display:block;width:100%;height:auto;overflow:hidden}:root{--paper:#faf9f5;--ink:#111c35;--body:#37455d;--blue:#244ce6;--line:#cbd1df;--wash:#e9efff;--star:#f58c47;--ease:cubic-bezier(.2,.75,.25,1)}
+:root[data-mode=night]{color-scheme:dark;--paper:#0b1326;--ink:#f5f6ff;--body:#c4cfe6;--blue:#9cbaff;--line:#334160;--wash:#172747;--star:#ffb56d}
+html{scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);transition:background-color .45s,color .45s}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(16px);z-index:8}
+header,footer,.entry+.entry,.sectionhead,article,.timeline,.output{border-color:var(--line)}
+header:after{content:"";position:absolute;bottom:-1px;height:2px;left:0;width:100%;background:var(--blue);transform:scaleX(var(--read,0));transform-origin:left}
+header>a,.hero h1 span,.hero .label,.label,summary,nav a.active,a:hover{color:var(--blue)}
+.hero h1 span{font-style:italic;font-weight:400;letter-spacing:-.065em}
+.hero h1{font-size:clamp(4.1rem,7.95vw,7rem)}
+.hero p,p,.output span{color:var(--body)}
+nav a{position:relative}
+nav a:after{content:"";position:absolute;bottom:-6px;left:0;right:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav a:is(:hover,.active):after{transform:scaleX(1)}
+button{cursor:pointer;font:inherit;color:inherit}
+#theme{width:36px;height:36px;border:1px solid var(--line);background:transparent;border-radius:50%;display:grid;place-items:center;padding:0;transition:transform .5s var(--ease)}
+#theme:hover{transform:rotate(32deg);color:var(--blue)}
+[data-mode=night] .moon,html:not([data-mode=night]) .sun{display:none}
+.primary{display:inline-flex;align-items:center;gap:14px;transition:transform .3s,box-shadow .3s;background:#244ce6}
+.primary:hover{transform:translateY(-3px);box-shadow:0 10px 26px #244ce63b}
+.primary:after{content:'↗';font:1.15em Arial;transition:transform .3s}
+.hero .primary:after{content:'↘'}
+.primary:hover:after{transform:translateX(3px)}
+.hero figure:before{content:'';position:absolute;inset:-8%;background:radial-gradient(ellipse closest-side,#729fff65,transparent);z-index:-2}
+.hero .frame{box-shadow:0 20px 50px #071b451a;border-radius:48% 48% 46% 46% / 40% 40% 37% 37%;width:71%}
+.orbits{position:absolute;inset:0;width:100%;height:100%;overflow:visible;color:var(--blue);pointer-events:none;transform:translate(var(--dx,0),var(--dy,0));transition:transform .85s var(--ease)}
+.behind{z-index:-1}
+.orbits path{vector-effect:non-scaling-stroke}
+.orbits .thread{stroke:currentColor;fill:none;stroke-width:1.25}
+.orbits .gold{fill:var(--star)}
+.orbits .comet{fill:currentColor}
+.hero figure{aspect-ratio:1.05}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes drift{50%{scale:1.14;rotate:12deg}}
+@media(prefers-reduced-motion:no-preference){
+.hero .intro>*,.hero figure,.seen,details[open] p{animation:enter .76s var(--ease) backwards}
+.hero .intro>:nth-child(2){animation-delay:.06s}.hero .intro>:nth-child(3){animation-delay:.12s}.hero .intro>:nth-child(4){animation-delay:.17s}.hero .links,.hero figure{animation-delay:.22s}
+.spark{transform-box:fill-box;transform-origin:center;animation:drift 4s ease-in-out infinite}
+}
+.timeline>div{padding-left:26px;border-left:1px solid var(--line)}
+.entry{position:relative}
+.entry:before{content:'';position:absolute;left:-32px;top:5px;width:10px;height:10px;background:var(--blue);border-radius:50%;box-shadow:0 0 0 5px var(--paper);transition:box-shadow .3s}
+.entry+.entry:before{top:30px}.entry:hover:before{box-shadow:0 0 0 7px var(--wash)}
+.plot,.example{border-radius:22px;background:var(--wash);color:var(--ink);padding:clamp(22px,3vw,44px)}
+.plot{background:#101e43;color:white;position:relative;overflow:hidden}
+.plot .label{color:#abc3ff}
+.plot strong{margin:15px 0 24px;font:normal 1.6rem/1.2 Georgia;letter-spacing:-.03em}
+.plot output{display:block;font:italic 4.6rem/1.2 Georgia;letter-spacing:-.06em;margin:20px 0 8px;color:#c6daff}
+.track{background:repeating-linear-gradient(90deg,#ffffff24 0 1px,transparent 1px 10%),#ffffff0c;height:28px;margin:10px 0 8px;border-right:1px solid #ffffff24}
+.track i{display:block;width:39%;height:100%;background:linear-gradient(90deg,#406aff,#93deff);transition:width .65s var(--ease)}
+.scale{display:flex;justify-content:space-between;font:.78rem monospace;color:#baccf6}
+.plot .choices button{background:transparent;color:#fff;border-color:#6077a6;font: .92rem Arial;padding:12px 6px}
+.plot .choices button[aria-pressed=true]{background:#e9f0ff;color:#101e43}
+.choices button{transition:background-color .24s,color .24s,transform .24s}
+.choices button:hover{transform:translateY(-2px)}
+.meter{position:relative;width:96px;height:32px;padding:4px;border:2px solid;border-radius:7px;margin:4px 0 12px;color:var(--blue)}
+.meter:after{content:'';position:absolute;right:-7px;width:4px;height:12px;top:8px;border-radius:0 3px 3px 0;background:currentColor}
+.meter i{display:block;height:100%;border-radius:2px;background:currentColor;width:0;transition:width .45s var(--ease)}
+.meter[data-value="-1"]{background:repeating-linear-gradient(-45deg,transparent 0 5px,#889fd855 5px 8px)}
+.meter[data-value="0"]{color:#d95136}
+.output{min-height:160px}
+@media(max-width:760px){.hero h1{font-size:13.7vw}.hero figure{max-width:370px}.hero .label{letter-spacing:.06em}.hero .links{flex-wrap:wrap}.hero{gap:32px}.hero .frame{width:72%}header{height:65px}header nav{gap:12px}header>a{font-size:1.95rem}#theme{width:30px;height:30px}.timeline>div{margin-left:6px}}
+@media(max-width:440px){header nav a[href^="https"]{display:none}.hero .links{gap:14px}.hero .primary{gap:6px;padding-inline:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hero .frame{position:relative}
+.hero .frame svg{aspect-ratio:4/5}
+.hero h1{white-space:nowrap}
+.orbits.behind{pointer-events:none}
+@media(max-width:760px){.hero h1{font-size:min(13.7vw,6rem)}}
+@media(min-width:761px) and (max-width:960px){.hero .links{gap:15px}.hero .links a{font-size:.94rem}.hero .primary{padding-inline:15px}.hero .label{font-size:.74rem}}
+@media(max-width:360px){.hero .label{font-size:.65rem}.hero .links a{font-size:.8rem}header nav{gap:8px}}
+@media(prefers-reduced-motion:no-preference){
+.orbits .comet-dot{animation:glide 4s ease-in-out infinite alternate}
+@keyframes glide{from{transform:translate(-8px,-9px)}to{transform:translate(7px,12px)}}
+}
+</style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
+<body id="top"><header><a href="#top" aria-label="Jasmine Barba home">JB</a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a><button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></nav></header>
 <main><section class="hero"><div class="intro"><div class="label">Engineering · Product · Operations</div><h1>Jasmine <span>Barba</span></h1>
 <p>I study electrical engineering at UC Irvine. I’m at my best when I can dig into a technical question, explain what I found, and help a team decide what to do next.</p>
 <p>I work in product and operations at SRND AI, an early-stage startup. At Cornell, I used Python to investigate what was changing the radio signals we received from pulsars.</p>
 <div class="links"><a class="primary" href="#work">Explore projects</a><a href="Jasmine_Barba_Resume.pdf" download>Download résumé</a></div></div>
-<figure><canvas width="1600" height="1400" aria-hidden="true"></canvas><div class="frame"><svg viewBox="342 352 440 550" role="img" aria-label="Jasmine Barba" xmlns="http://www.w3.org/2000/svg"><image href="headshot.webp" width="1086" height="1448"/></svg></div></figure></section>
+<figure>
+<svg class="orbits behind" viewBox="0 0 500 476" aria-hidden="true">
+<g class="thread" transform="rotate(-24 250 238)" stroke="currentColor" fill="none">
+<ellipse cx="250" cy="238" rx="278" ry="111"/>
+<ellipse cx="250" cy="238" rx="282" ry="122" opacity=".45"/>
+<ellipse cx="250" cy="238" rx="226" ry="216" stroke-dasharray="2 7" opacity=".55"/>
+</g>
+<g transform="translate(60 86)"><path class="spark comet" d="M0 -20 Q1 -1 18 0 Q1 1 0 20 Q-1 1 -18 0 Q-1 -1 0 -20Z"/></g>
+<circle cx="86" cy="58" r="4" class="gold"/>
+<circle cx="457" cy="329" r="5" class="comet"/>
+<g transform="translate(432 377) scale(.7)"><path class="gold spark" d="M0 -20 Q1 -1 18 0 Q1 1 0 20 Q-1 1 -18 0 Q-1 -1 0 -20Z"/></g>
+</svg><div class="frame"><svg viewBox="342 352 440 550" role="img" aria-label="Jasmine Barba" xmlns="http://www.w3.org/2000/svg"><image href="headshot.webp" width="1086" height="1448"/></svg></div><svg class="orbits" viewBox="0 0 500 476" aria-hidden="true">
+<g transform="rotate(-24 250 238)">
+<path class="thread" d="M-28 238 A278 111 0 0 0 528 238" style="stroke:var(--blue)"/>
+<path class="thread" d="M-32 238 A282 122 0 0 0 532 238" opacity=".55"/>
+<circle class="gold" cx="87" cy="328" r="8" stroke="var(--paper)" stroke-width="2"/>
+<circle class="comet comet-dot" cx="509" cy="198" r="6"/>
+</g></svg></figure></section>
 <section id="experience" class="timeline"><h2>Experience</h2><div>
 <div class="entry"><div class="label">SRND AI · July 2026 – Present</div><h3>Product &amp; Operations Intern</h3><p>I work across product development, technical troubleshooting, and brand marketing.</p></div>
 <div class="entry"><div class="label">NOAA · Summer 2027 · Upcoming</div><h3>Hollings Scholar</h3><p>This summer, I’ll build a digital twin prototype of NOAA’s satellite antenna services to explore how much demand the network can handle. I’ll compare commercial software with an in-house prototype and recommend an approach based on cost and how well each option works with NOAA’s existing ground systems.</p></div>
 <div class="entry"><div class="label">Santa Barbara Police Department · 2024 – 2026</div><h3>Strategic Operations Intern</h3><p>I coordinated events with local businesses and community partners and contributed to digital outreach that drew more than 697,000 views in 90 days.</p></div>
 </div></section>
 <section id="work"><div class="sectionhead"><h2>Selected projects</h2><a href="https://github.com/jasminebarba">GitHub</a></div><article><div><div class="label">Cornell University · NANOGrav · 2026</div><h3>How much did distance explain?</h3><p>As a research fellow at Cornell, I built a Python pipeline to compare 15 years of NANOGrav pulsar observations with maps of interstellar dust.</p><p>Pulsars behind more dust appeared to have noisier dispersion measurements. Once I accounted for distance, the correlation fell from 0.39 to about 0.10. That left little evidence for an independent link in this sample.</p><details><summary>Why distance mattered</summary><p>Light from a more distant pulsar travels through more interstellar material. Distance could influence both measurements. I used partial correlation to see how much of the relationship remained after accounting for that shared factor.</p></details><a href="https://github.com/jasminebarba/pulsar-dm-noise-analysis">See the analysis and plots</a></div>
-<div class="plot"><strong>Dust reddening and dispersion noise</strong><small>Before controlling for distance</small><b>0.39</b><div class="bar"><i style="width:39%"></i></div><small>After controlling for distance</small><b>≈ 0.10</b><div class="bar"><i style="width:10%"></i></div><small>Positive correlations shown on a 0–1 scale</small></div></article>
+<div class="plot">
+<div class="label">Cornell · Correlation</div>
+<strong>Dust reddening and dispersion noise</strong>
+<div class="choices" role="group" aria-label="Compare correlation estimates">
+<button data-correlation="39" aria-pressed="true">Unadjusted</button>
+<button data-correlation="10" aria-pressed="false">Adjust for distance</button>
+</div>
+<div aria-live="polite" aria-atomic="true"><output id="result">0.39</output><small id="interpret">Before accounting for distance</small></div>
+<div class="track" aria-hidden="true"><i></i></div>
+<div class="scale"><span>0</span><span>0.5</span><span>1</span></div>
+</div></article>
 <article><div class="example"><div class="label">Interactive demo · Simulated data</div><h4>What should the dashboard show?</h4><p>MAVLink uses −1 for an unavailable battery estimate. Try switching between −1 and 0.</p>
 <fieldset><legend>Try a simulated reading</legend><div class="choices"><button aria-pressed="true" data-reading="-1">−1</button><button aria-pressed="false" data-reading="0">0</button><button aria-pressed="false" data-reading="55">55</button></div></fieldset>
-<div class="output" aria-live="polite"><b id="display">Battery unknown</b><span id="explain">Count this as missing. Leave it out of the minimum.</span></div></div><div><div class="label">UC Irvine · EECS 195 · 2026</div><h3>When zero and unknown look the same</h3><p>An empty battery and a missing reading call for different responses. A dashboard that displays both as 0% makes them impossible to tell apart.</p><p>I handled the Orange Pi setup and telemetry software for our team. My Python simulation checks that all 30 MAVLink packets arrive unchanged and in order. A separate test makes sure a missing reading never counts as an empty battery.</p><details><summary>How I tested it</summary><p>I sent ten sets of heartbeat, position and battery messages through a local UDP relay. The tests compare each frame byte for byte and check sequence numbers. All eight tests passed in GitHub Actions. This was a software simulation.</p></details><a href="https://github.com/jasminebarba/EECS195-Drone-AI">See the code and tests</a></div></article></section>
+<div class="output" aria-live="polite"><div class="meter" data-value="-1" aria-hidden="true"><i></i></div><b id="display">Battery unknown</b><span id="explain">Count this as missing. Leave it out of the minimum.</span></div></div><div><div class="label">UC Irvine · EECS 195 · 2026</div><h3>When zero and unknown look the same</h3><p>An empty battery and a missing reading call for different responses. A dashboard that displays both as 0% makes them impossible to tell apart.</p><p>I handled the Orange Pi setup and telemetry software for our team. My Python simulation checks that all 30 MAVLink packets arrive unchanged and in order. A separate test makes sure a missing reading never counts as an empty battery.</p><details><summary>How I tested it</summary><p>I sent ten sets of heartbeat, position and battery messages through a local UDP relay. The tests compare each frame byte for byte and check sequence numbers. All eight tests passed in GitHub Actions. This was a software simulation.</p></details><a href="https://github.com/jasminebarba/EECS195-Drone-AI">See the code and tests</a></div></article></section>
 <section class="about" id="about"><h2>About me</h2><div><p>I’m passionate about education outreach. In my free time, I love spending time with my dog and playing guitar. I like to write songs, and I love to sing.</p><div class="links"><a class="primary" href="https://www.linkedin.com/in/jasminebarba">Connect on LinkedIn</a><a href="Jasmine_Barba_Resume.pdf" download>Résumé (PDF)</a></div></div></section></main>
 <footer><span>Jasmine Barba</span><nav><a href="https://github.com/jasminebarba">GitHub</a><a href="#top">Back to top</a></nav></footer><script>
 const states = {
@@ -51,24 +153,69 @@ const states = {
 const options = document.querySelectorAll('[data-reading]')
 options.forEach(button => button.addEventListener('click', () => {
  options.forEach(option => option.setAttribute('aria-pressed',String(option === button)))
+ const meter = document.querySelector('.meter')
+ meter.dataset.value = button.dataset.reading
+ meter.firstElementChild.style.width = Math.max(0, Number(button.dataset.reading)) + '%'
  const [label, explanation] = states[button.dataset.reading]
  document.getElementById('display').textContent = label
  document.getElementById('explain').textContent = explanation
 }))
-const c=document.querySelector('canvas'),ctx=c.getContext('2d')
-ctx.scale(2,2);ctx.translate(400,350);ctx.rotate(-.19);ctx.scale(.93,.93)
-const bell=x=>Math.exp(-x*x),sin=Math.sin
-for(let j=0;j<112;j++){
- const t=j/111,y=(t-.5)*414
- ctx.beginPath()
- for(let i=-310;i<=310;i++){
- const x=i+y*.29, u=i+37*sin(t*6)+13*sin(t*19)
- const envelope=bell(i/186)*Math.pow(sin(t*Math.PI),.58)
- const pulse=198*bell(u/58)+88*bell((u-113)/44)+56*bell((u+135)/31)
- const noise=18*sin(i*.057+t*17)+10*sin(i*.114-t*22)+6*sin(i*.23+t*48)+3*sin(i*.39-t*59)
- const h=y+65-envelope*(pulse+noise+28*sin(i*.029+t*16))+14*sin(i*.016+t*5)
- ctx.lineTo(x,h)
- }
- ctx.strokeStyle='hsl('+(221+9*t)+' 90% '+(54-16*t)+'%)';ctx.lineWidth=1.35;ctx.stroke()
+const one = selector => document.querySelector(selector)
+const root = document.documentElement
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+const theme = one('#theme')
+function setTheme(mode) {
+  root.dataset.mode = mode
+  theme.setAttribute('aria-pressed', String(mode === 'night'))
 }
+try { setTheme(localStorage.getItem('jb-mode') || 'day') } catch { setTheme('day') }
+theme.onclick = () => {
+  setTheme(root.dataset.mode === 'night' ? 'day' : 'night')
+  try { localStorage.setItem('jb-mode', root.dataset.mode) } catch {}
+}
+
+const portrait = one('.hero figure')
+portrait.onpointermove = event => {
+  if (motion.matches || event.pointerType !== 'mouse') return
+  const rect = portrait.getBoundingClientRect()
+  portrait.style.setProperty('--dx', ((event.clientX - rect.left) / rect.width - .5) * 22 + 'px')
+  portrait.style.setProperty('--dy', ((event.clientY - rect.top) / rect.height - .5) * 18 + 'px')
+}
+portrait.onpointerleave = () => {
+  portrait.style.removeProperty('--dx')
+  portrait.style.removeProperty('--dy')
+}
+const links = [...document.querySelectorAll('header nav a[href^="#"]')]
+function updateNavigation() {
+  const distance = root.scrollHeight - innerHeight
+  const progress = distance > 0 ? Math.min(1,Math.max(0,scrollY / distance)) : 0
+  root.style.setProperty('--read', progress)
+  const current = progress > .995 ? links.at(-1) : links.filter(a => one(a.hash).getBoundingClientRect().top < innerHeight * .36).pop()
+  links.forEach(a => {
+    a.classList.toggle('active', a === current)
+    if (a === current) a.setAttribute('aria-current','location')
+    else a.removeAttribute('aria-current')
+  })
+}
+addEventListener('scroll', updateNavigation, {passive:true})
+addEventListener('resize', updateNavigation)
+updateNavigation()
+if ('IntersectionObserver' in window) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const item of entries) if (item.isIntersecting) {
+      item.target.classList.add('seen')
+      reveal.unobserve(item.target)
+    }
+  })
+  document.querySelectorAll('.entry,.sectionhead,article,.about').forEach(el => reveal.observe(el))
+}
+
+const comparisons = document.querySelectorAll('[data-correlation]')
+comparisons.forEach(button => button.onclick = () => {
+  comparisons.forEach(other => other.setAttribute('aria-pressed', String(other === button)))
+  const adjusted = button.dataset.correlation === '10'
+  one('#result').textContent = adjusted ? '≈ 0.10' : '0.39'
+  one('.track i').style.width = button.dataset.correlation + '%'
+  one('#interpret').textContent = adjusted ? 'After accounting for distance' : 'Before accounting for distance'
+})
 </script></body></html>
