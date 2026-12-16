@@ -14,7 +14,7 @@ header{height:78px}header>a{font-size:2.35rem;color:#183ed0}
 .hero h1 span{display:inline}.hero p{font-size:clamp(1.1rem,1.4vw,1.32rem);line-height:1.5;max-width:42ch;color:#303a49}
 .hero p+p{margin-top:18px}.hero .intro{padding-right:6%;position:relative;z-index:1}
 .hero figure{position:relative;display:grid;place-items:center;isolation:isolate}
-.hero img{width:77%;max-width:435px;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 64%;border-radius:50% 50% 5px 5px / 40% 40% 5px 5px;display:block}
+.hero .frame{overflow:hidden;width:77%;max-width:435px;aspect-ratio:4/5;height:auto;border-radius:50% 50% 5px 5px / 40% 40% 5px 5px;display:block}
 .hero canvas{position:absolute;z-index:-1;width:122%;top:-6%;left:-11%;transform:rotate(-11deg);opacity:.84;pointer-events:none}
 body{overflow-x:clip}.hero .label{font-size:.86rem;color:#1942d9}
 .timeline{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding:52px 0;border-top:1px solid #acb6c9}
@@ -22,15 +22,15 @@ body{overflow-x:clip}.hero .label{font-size:.86rem;color:#1942d9}
 .entry+.entry{margin-top:25px;border-top:1px solid #d2d7df;padding-top:25px}.entry .label{letter-spacing:.055em}
 .articlelink{color:#153cc8}article{grid-template-columns:1fr 1fr;gap:6%}.example{padding:clamp(24px,3vw,44px)}
 .about{border-top:none;align-items:start;grid-template-columns:1fr 2fr;padding:56px 0;gap:5%}.about p{max-width:65ch}
-@media(max-width:760px){.hero{display:flex;gap:42px;padding:38px 0 44px}.hero .intro{padding:0}.hero .label{font-size:.74rem}.hero h1{font-size:clamp(2.95rem,13.6vw,5.9rem);margin:14px 0 20px}.hero p{max-width:100%}.hero figure{max-width:390px}.hero img{width:76%}.hero canvas{width:112%;left:-6%}.timeline,.about{display:flex;flex-direction:column;gap:25px;padding:40px 0}.about h2{margin:0}.hero .links{gap:18px;margin-top:24px}.hero .links a{font-size:.94rem}.primary{padding:12px 17px}header nav{gap:14px}header{gap:12px}nav a{font-size:.85rem}.example{order:2}}
+@media(max-width:760px){.hero{display:flex;gap:42px;padding:38px 0 44px}.hero .intro{padding:0}.hero .label{font-size:.74rem}.hero h1{font-size:clamp(2.95rem,13.6vw,5.9rem);margin:14px 0 20px}.hero p{max-width:100%}.hero figure{max-width:390px}.hero .frame{width:76%}.hero canvas{width:112%;left:-6%}.timeline,.about{display:flex;flex-direction:column;gap:25px;padding:40px 0}.about h2{margin:0}.hero .links{gap:18px;margin-top:24px}.hero .links a{font-size:.94rem}.primary{padding:12px 17px}header nav{gap:14px}header{gap:12px}nav a{font-size:.85rem}.example{order:2}}
 @media(max-width:390px){header nav{gap:10px}header nav a{font-size:.8rem}.hero .links{gap:14px}.hero .links a{font-size:.86rem}}
-</style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
+.hero .frame img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(2.12);transform-origin:54% 25%}</style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
 <body id="top"><header><a href="#top" aria-label="Jasmine Barba home">JB</a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a></nav></header>
 <main><section class="hero"><div class="intro"><div class="label">Engineering · Product · Operations</div><h1>Jasmine <span>Barba</span></h1>
 <p>I study electrical engineering at UC Irvine. I’m at my best when I can dig into a technical question, explain what I found, and help a team decide what to do next.</p>
 <p>At SRND AI, I test AI workflows and turn customer feedback into product recommendations. At Cornell, I used Python to investigate what was changing the radio signals we received from pulsars.</p>
 <div class="links"><a class="primary" href="#work">Explore projects</a><a href="Jasmine_Barba_Resume.pdf" download>Download résumé</a></div></div>
-<figure><canvas width="1600" height="1400" aria-hidden="true"></canvas><img src="headshot.webp" alt="Jasmine Barba" width="1086" height="1448"></figure></section>
+<figure><canvas width="1600" height="1400" aria-hidden="true"></canvas><div class="frame"><img src="headshot.webp" alt="Jasmine Barba" width="1086" height="1448"></div></figure></section>
 <section id="experience" class="timeline"><h2>Experience</h2><div>
 <div class="entry"><div class="label">SRND AI · July 2026 – Present</div><h3>Product &amp; Operations Intern</h3><p>I investigate usability issues, compare competing products, and prototype changes. I explain the trade-offs to our leadership team and write customer-facing updates about new features.</p></div>
 <div class="entry"><div class="label">NOAA · Summer 2027 · Upcoming</div><h3>Hollings Scholar</h3><p>I’ll work with the satellite ground systems team. I proposed adding a small software model of an antenna service to my internship project, and the team included it in the plan.</p></div>
