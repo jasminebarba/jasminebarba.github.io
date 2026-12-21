@@ -4,15 +4,15 @@
 <meta name="description" content="Jasmine Barba studies electrical engineering at UC Irvine. Product and operations at SRND AI, pulsar research at Cornell and satellite ground systems at NOAA in summer 2027.">
 <style>
 :root{
-  --paper:#f9f6f0; --ink:#30211c; --copy:#53443e; --accent:#80423e;
-  --line:#d9cec4; --tint:#ede2d9; --soft:#ead2cb;
+  --paper:#faf8f2; --ink:#302a22; --copy:#514b40; --accent:#565f42;
+  --line:#d6cdbd; --tint:#edeadf; --soft:#e9d9cb;
   --serif:"Bodoni 72","Baskerville","Times New Roman",serif;
   --ease:cubic-bezier(.2,.72,.22,1);
 }
 :root[data-mode=night]{
   color-scheme:dark;
-  --paper:#241b19; --ink:#fff5ea; --copy:#e0d0c8; --accent:#efbcb1;
-  --line:#52423d; --tint:#352724; --soft:#513632;
+  --paper:#22251e; --ink:#fff5ea; --copy:#e0d0c8; --accent:#d9daaf;
+  --line:#515444; --tint:#2e332a; --soft:#3d362d;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -31,7 +31,7 @@ h3,h4{font-size:clamp(2.35rem,4vw,4rem);margin:18px 0 25px}
 header,nav,.links,footer,.sectionhead{display:flex;align-items:center}
 header,footer,.sectionhead{justify-content:space-between}
 header,section,footer{padding-inline:max(6.8vw,(100vw - 1270px)/2)}
-header{position:sticky;z-index:5;top:0;height:77px;background:var(--paper);border-bottom:1px solid var(--line);transition:background .42s}
+header{position:sticky;z-index:5;top:0;height:81px;background:var(--paper);border-bottom:1px solid var(--line);transition:background .42s}
 header:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:1px;background:var(--accent);transform:scaleX(var(--read,0));transform-origin:left}
 header>a{font:italic 2.55rem/1 var(--serif);letter-spacing:-.17em;padding-right:10px}
 header>a span{font-style:normal;font-size:.86em}
@@ -48,14 +48,14 @@ article a:hover:after,.links a:not(.primary):hover:after,.sectionhead a:hover:af
 #theme:hover{transform:rotate(30deg)}
 [data-mode=night] .moon,html:not([data-mode=night]) .sun{display:none}
 .label,.folio,figcaption{font-size:.69rem;font-weight:500;text-transform:uppercase;letter-spacing:.155em;line-height:1.6;color:var(--accent)}
-.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:7%;align-items:center;padding-block:clamp(54px,6vw,100px) clamp(70px,7.5vw,126px)}
-.hero h1{font-size:clamp(5.3rem,10.75vw,10.1rem);line-height:.79;letter-spacing:-.073em;margin:.28em 0 .31em -.035em}
-.hero h1 span{display:block;margin:.02em 0 0 .61em;font-style:italic;letter-spacing:-.065em;color:var(--accent)}
-.hero p{max-width:49ch;font-size:clamp(.99rem,1.19vw,1.14rem);line-height:1.58}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:7%;align-items:center;padding-block:clamp(44px,4.5vw,80px) clamp(58px,5.7vw,104px)}
+.hero h1{font-size:clamp(5.3rem,10.65vw,10rem);line-height:.79;letter-spacing:-.059em;margin:.28em 0 .31em -.035em}
+.hero h1 span{display:block;margin:.02em 0 0 .61em;font-style:italic;letter-spacing:-.052em;color:var(--accent)}
+.hero p{max-width:46ch;font-size:clamp(1rem,1.28vw,1.18rem);line-height:1.58}
 .links{flex-wrap:wrap;gap:20px 30px;margin-top:32px}
 .primary{background:var(--ink);color:var(--paper);padding:14px 27px;border:1px solid var(--ink);transition:background .32s,color .32s,transform .4s var(--ease)}
 .primary:hover{color:var(--ink);background:transparent;transform:translateY(-2px)}
-figure{width:96%;max-width:530px;justify-self:end;position:relative}
+figure{width:92%;max-width:492px;justify-self:end;position:relative}
 .frame{overflow:hidden;background:var(--tint);aspect-ratio:4/5}
 .frame svg{width:100%;height:auto;display:block;transition:transform 1.8s var(--ease)}
 @media(hover:hover){figure:hover .frame svg{transform:scale(1.035)}}
@@ -81,19 +81,19 @@ summary:before{content:"+";margin-right:8px}
 details[open] summary:before{content:"−"}
 details p{font-size:.95rem;padding-top:14px}
 .plot,.example{padding:clamp(25px,4.25vw,72px)}
-.plot{background:#48282a;color:#fff5ec;--line:#805e5c}
-.plot .label{color:#e7c2b8}
+.plot{background:#38412e;color:#fff5ec;--line:#778067}
+.plot .label{color:#e2ddbf}
 .plot strong,.example h4{display:block;font:normal clamp(1.9rem,3vw,3.2rem)/1.04 var(--serif);letter-spacing:-.04em;margin:18px 0 28px}
 .plot output{display:block;font:italic clamp(4rem,7vw,7.1rem)/1.1 var(--serif);letter-spacing:-.06em;margin:30px 0 8px}
-.track{height:5px;background:#805e5c;margin:16px 0 8px}
-.track i{display:block;background:#f5cec1;height:100%;width:39%;transition:width .75s var(--ease)}
+.track{height:5px;background:#778067;margin:16px 0 8px}
+.track i{display:block;background:#e4d4ad;height:100%;width:39%;transition:width .75s var(--ease)}
 .scale{display:flex;justify-content:space-between;font-size:.72rem}
 .choices{display:flex;border:1px solid var(--line)}
 .choices button{flex:1;padding:11px 6px;font-size:.86rem;transition:background .3s,color .3s}
 .choices button+button{border-left:1px solid var(--line)}
 .choices button:hover{background:#a77c7126}
 .choices button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-.plot .choices button[aria-pressed=true]{background:#f5dfd6;color:#48282a}
+.plot .choices button[aria-pressed=true]{background:#f0ebda;color:#38412e}
 .example{background:var(--tint)}
 fieldset{border:0;padding:0;margin:24px 0;min-width:0}
 legend{font-size:.84rem;margin-bottom:8px;padding:0}
@@ -138,14 +138,576 @@ footer span{font:italic 1.6rem var(--serif);letter-spacing:-.045em}
 @media(max-width:500px){header nav a[href^="https"]{display:none}.links a{font-size:.82rem}.sectionhead{align-items:end}.sectionhead h2{max-width:8ch}}
 @media(max-width:365px){nav{gap:11px}nav a{font-size:.75rem}.primary{padding:12px}.links{gap:13px}.label{letter-spacing:.07em}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+header>a{color:var(--accent);display:flex;align-items:center}
+header nav a,.primary{font-size:.74rem;letter-spacing:.08em;font-weight:500;text-transform:uppercase}
+.hero h1 span{margin-top:.055em}
+.hero .label{display:flex;align-items:center;gap:16px}
+.hero .label:before{content:"";width:36px;height:1px;background:currentColor}
+.links .primary{font-size:.72rem;padding:17px 26px;background:var(--accent);border-color:var(--accent)}
+.links .primary:hover{background:transparent;color:var(--accent)}
+.links a svg{vertical-align:-2px;margin-left:8px;transition:transform .35s var(--ease)}
+.links a:hover svg{transform:translateY(2px)}
+.frame{outline:1px solid var(--line);outline-offset:7px}
+figcaption{margin-top:24px}
+.timeline>div:first-child p{margin-top:28px;max-width:40ch}
+.coast{display:block;width:95%;max-width:406px;margin:32px 0 0;color:var(--accent)}
+.timeline .entry p{max-width:54ch}
+.timeline h3{line-height:1.08}
+.sectionhead em,.about em{color:var(--accent)}
+.sectionhead a,article a{color:var(--accent)}
+.about .links .primary{background:var(--ink);border-color:var(--ink)}
+.about .links .primary:hover{background:transparent;color:var(--ink)}
+@media(min-width:761px) and (max-width:1040px){
+ .hero .label:before{display:none}
+ .hero .label{letter-spacing:.08em;font-size:.62rem}
+ .links .primary{padding:14px 17px}
+ .hero .links{gap:15px}
+ .hero .links a:not(.primary){font-size:.8rem}
+ .hero .links svg{margin-left:4px}
+}
+@media(max-width:760px){
+ header>a svg{height:48px;width:40px}
+ header nav a{font-size:.68rem;letter-spacing:.06em}
+ .hero .label{justify-content:center;letter-spacing:.13em;font-size:.64rem}
+ .hero .label:before{display:none}
+ .hero h1{width:fit-content;align-self:center;padding-right:.12em;margin-bottom:6px}
+ .hero h1 span{margin-left:.86em}
+ .hero figure{width:86%;max-width:340px}
+ .hero .links{order:3;justify-content:center}
+ .hero p{order:4}
+ .hero .links .primary{padding:14px 18px;font-size:.68rem}
+ .timeline>div:first-child p{max-width:55ch}
+ .coast{max-width:330px;width:85%;margin:24px auto 4px}
+ .links a svg{margin-left:4px}
+}
+@media(max-width:380px){
+ header nav a{font-size:.61rem}
+ .hero .links{gap:12px}
+ .hero .links .primary{padding:13px 12px;font-size:.62rem}
+ .hero .links a:not(.primary){font-size:.77rem}
+ .hero .label{letter-spacing:.07em;font-size:.59rem}
+}
 </style><meta property="og:title" content="Jasmine’s Portfolio"><meta property="og:description" content="Engineering, product and operations work by Jasmine Barba."><meta property="og:type" content="website"></head>
-<body id="top"><header><a href="#top" aria-label="Jasmine Barba home">J<span>B</span></a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a><button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></nav></header>
-<main><section class="hero"><div class="intro"><div class="label">Engineering · Product · Operations</div><h1>Jasmine <span>Barba</span></h1>
+<body id="top"><header><a href="#top" aria-label="Jasmine Barba home"><svg width="48" height="57" viewBox="0 0 48 57" aria-hidden="true">
+<ellipse cx="24" cy="28.5" rx="20.7" ry="25" fill="none" stroke="currentColor" stroke-width=".85"/>
+<path fill="currentColor" d="M14 16h13v.85c-3.8.1-4.3.6-4.3 3.4v10.6c0 6-2.7 8.8-7.3 8.8-3.2 0-5.1-1.5-5.1-3.5 0-1.3.8-2.2 2-2.2s1.9 1 1.9 2.1c0 .9-.6 1.3-.6 1.9 0 .5.8.8 1.9.8 2.5 0 3.6-2.1 3.6-7.1V20.2c0-2.8-.6-3.2-5.1-3.35Z"/>
+<path fill="currentColor" fill-rule="evenodd" d="M20 21h9c5 0 7.7 1.6 7.7 4.8 0 2.4-1.9 4.1-5.1 4.8 4.2.5 6.4 2.3 6.4 5.2 0 3.7-3.6 5.7-9.1 5.7H20v-.8c3.3-.1 3.8-.4 3.8-2.9V24.7c0-2.4-.4-2.8-3.8-2.9Zm7 .9v8.3h1.3c3.6 0 5.1-1.6 5.1-4.3 0-2.8-1.8-4-5-4Zm0 9.2v7.2c0 1.9.6 2.3 2.7 2.3 3.1 0 4.9-1.7 4.9-4.7 0-3.2-2.2-4.8-6.3-4.8Z"/>
+</svg></a><nav><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="https://www.linkedin.com/in/jasminebarba">LinkedIn</a><button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></nav></header>
+<main><section class="hero"><div class="intro"><div class="label">Engineering &nbsp;·&nbsp; Product &nbsp;·&nbsp; Operations</div><h1>Jasmine <span>Barba</span></h1>
 <p>I study electrical engineering at UC Irvine. I’m at my best when I can dig into a technical question, explain what I found, and help a team decide what to do next.</p>
+
+<div class="links"><a class="primary" href="#work">Explore projects</a><a href="Jasmine_Barba_Resume.pdf" download>Download résumé<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" stroke="currentColor" fill="none"><path d="M8 1v10m-4-4 4 4 4-4M2 12v2h12v-2"/></svg></a></div></div>
+<figure><div class="frame"><svg viewBox="342 352 440 550" role="img" aria-label="Jasmine Barba" xmlns="http://www.w3.org/2000/svg"><image href="headshot.webp" width="1086" height="1448"/></svg></div><figcaption>UC Irvine<i></i>California</figcaption></figure></section>
+<section id="experience" class="timeline"><div><span class="folio">01 &nbsp; / &nbsp; Background</span><h2>Experience</h2>
 <p>I work in product and operations at SRND AI, an early-stage startup. At Cornell, I used Python to investigate what was changing the radio signals we received from pulsars.</p>
-<div class="links"><a class="primary" href="#work">Explore projects</a><a href="Jasmine_Barba_Resume.pdf" download>Download résumé</a></div></div>
-<figure><div class="frame"><svg viewBox="342 352 440 550" role="img" aria-label="Jasmine Barba" xmlns="http://www.w3.org/2000/svg"><image href="headshot.webp" width="1086" height="1448"/></svg></div><figcaption>Jasmine Barba<i></i>California</figcaption></figure></section>
-<section id="experience" class="timeline"><div><span class="folio">01 &nbsp; / &nbsp; Background</span><h2>Experience</h2></div><div>
+<svg class="coast" viewBox="0 0 520 222" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke="currentColor" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round">
+<g opacity=".63">
+<circle cx="191" cy="73" r="27" stroke-width=".8"/>
+<path d="M171 57h34" />
+<path d="M168 61h38" />
+<path d="M167 65h41" />
+<path d="M166 69h42" />
+<path d="M165 73h43" />
+<path d="M166 77h42" />
+<path d="M167 81h41" />
+<path d="M168 85h38" />
+<path d="M171 89h34" />
+<path d="M4 131Q67 129 96 121L124 115 132 116 159 105 181 106 202 98 217 99 252 79 274 74 292 68 309 70 342 57 372 52 385 48 404 55 429 50 449 57 471 43 514 31" />
+<path d="M82 132L113 129 135 120 148 121 178 111 210 110 233 96 265 94 282 83 308 78 339 82 360 74 384 76 419 58 451 69 510 54" />
+<path d="M319 72l-12 7" />
+<path d="M370 64l-12 7" />
+<path d="M316 75l-12 7" />
+<path d="M327 74l-12 7" />
+<path d="M239 100l-12 7" />
+<path d="M235 103l-12 7" />
+<path d="M229 96l-12 7" />
+<path d="M352 71l-12 7" />
+<path d="M231 103l-12 7" />
+<path d="M309 80l-12 7" />
+<path d="M287 82l-12 7" />
+<path d="M360 65l-12 7" />
+<path d="M290 79l-12 7" />
+<path d="M324 78l-12 7" />
+<path d="M319 78l-12 7" />
+<path d="M371 65l-12 7" />
+<path d="M279 84l-12 7" />
+<path d="M238 93l-12 7" />
+<path d="M254 91l-12 7" />
+<path d="M327 75l-12 7" />
+<path d="M293 79l-12 7" />
+<path d="M287 89l-12 7" />
+<path d="M314 75l-12 7" />
+<path d="M257 95l-12 7" />
+<path d="M383 60l-12 7" />
+<path d="M302 85l-12 7" />
+<path d="M290 87l-12 7" />
+<path d="M295 81l-12 7" />
+<path d="M373 59l-12 7" />
+<path d="M308 80l-12 7" />
+<path d="M330 72l-12 7" />
+<path d="M361 70l-12 7" />
+<path d="M384 57l-12 7" />
+<path d="M282 85l-12 7" />
+<path d="M293 88l-12 7" />
+<path d="M371 60l-12 7" />
+<path d="M232 104l-12 7" />
+<path d="M369 66l-12 7" />
+<path d="M250 89l-12 7" />
+<path d="M359 71l-12 7" />
+<path d="M368 65l-12 7" />
+<path d="M340 70l-12 7" />
+<path d="M237 98l-12 7" />
+<path d="M393 60l-12 7" />
+<path d="M349 74l-12 7" />
+<path d="M392 62l-12 7" />
+<path d="M61 72q6 -2 9 4q1 -6 8 -7" />
+<path d="M80 61q6 -2 9 4q1 -6 8 -7" />
+<path d="M109 78q6 -2 9 4q1 -6 8 -7" />
+</g>
+<path d="M4 132H169M149 134L172 129 179 125 193 125 223 111 241 109 256 105 268 107 296 93 337 91 346 95 386 85 413 84 448 74 511 69" />
+<path d="M157 134C235 133 253 138 259 141Q265 147 222 149Q134 153 122 165Q116 175 176 185" />
+<g opacity=".75">
+<path d="M86 137h22" />
+<path d="M68 149h15" />
+<path d="M53 147h19" />
+<path d="M56 144h7" />
+<path d="M40 182h29" />
+<path d="M33 153h18" />
+<path d="M6 177h7" />
+<path d="M112 140h15" />
+<path d="M11 152h5" />
+<path d="M41 147h27" />
+<path d="M57 167h20" />
+<path d="M151 136h26" />
+<path d="M24 147h30" />
+<path d="M44 170h14" />
+<path d="M168 138h32" />
+<path d="M188 139h16" />
+<path d="M37 137h6" />
+<path d="M83 139h32" />
+<path d="M67 175h32" />
+<path d="M44 171h22" />
+<path d="M26 172h19" />
+<path d="M93 171h5" />
+<path d="M35 162h17" />
+<path d="M159 144h6" />
+<path d="M136 143h32" />
+<path d="M10 163h29" />
+<path d="M201 140h29" />
+<path d="M35 151h15" />
+<path d="M48 165h4" />
+<path d="M194 129l-11 3" />
+<path d="M198 128l-11 3" />
+<path d="M202 127l-11 3" />
+<path d="M206 126l-11 3" />
+<path d="M210 126l-11 3" />
+<path d="M214 125l-11 3" />
+<path d="M218 124l-11 3" />
+<path d="M222 124l-11 3" />
+<path d="M226 123l-11 3" />
+<path d="M230 122l-11 3" />
+<path d="M234 122l-11 3" />
+<path d="M238 121l-11 3" />
+<path d="M242 120l-11 3" />
+<path d="M246 119l-11 3" />
+<path d="M250 119l-11 3" />
+<path d="M254 118l-11 3" />
+<path d="M258 117l-11 3" />
+<path d="M262 117l-11 3" />
+<path d="M266 116l-11 3" />
+<path d="M270 115l-11 3" />
+</g>
+<path d="M97 191Q110 169 201 159T300 131L359 110 517 89" />
+<g transform="translate(297 136) scale(0.45 0.44)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -4 -14 -6 -17 -7 -19 -7 -22 -7 -24 -8 -26 -6 -29 -8 -31 -9 -33 -8 -36 -9 -38 -9 -41 -8 -43 -9 -45 -7 -48 -9 -50 -9 -52 -8 -55 -9 -57 -7 -60 -7 -62 -8 -64 -8 -67 -6 -69 -7 -71 -7 -74 -5 -76 -6 -79 -5 -81 -4 -83 -5 -86 -4 -88 -3 -90 -2 -93 -2 -95 -1 -98 2 -100 2 -100 4 -98 5 -95 5 -93 7 -90 6 -88 7 -86 8 -83 8 -81 7 -79 8 -76 8 -74 9 -71 9 -69 8 -67 8 -64 8 -62 9 -60 11 -57 10 -55 10 -52 10 -50 8 -48 10 -45 8 -43 11 -41 9 -38 11 -36 8 -33 10 -31 9 -29 8 -26 7 -24 6 -22 7 -19 5 -17 3 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l1 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l4 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l5 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l2 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l7 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l6 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l5 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l2 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l5 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l10 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l5 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l7 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l8 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l6 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l1 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l6 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l5 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l4 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l2 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l4 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l2 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l4 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l8 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l5 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l7 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l2 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l5 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l3 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l3 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l1 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l2 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l1 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l1 -4" />
+</g>
+<g transform="translate(310 133) scale(0.55 0.61)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -4 -14 -4 -17 -7 -19 -8 -22 -7 -24 -8 -26 -7 -29 -9 -31 -7 -33 -10 -36 -8 -38 -10 -41 -9 -43 -9 -45 -8 -48 -8 -50 -10 -52 -10 -55 -8 -57 -7 -60 -8 -62 -7 -64 -6 -67 -7 -69 -6 -71 -6 -74 -6 -76 -5 -79 -4 -81 -5 -83 -4 -86 -4 -88 -3 -90 -2 -93 -1 -95 -1 -98 2 -100 2 -100 4 -98 5 -95 5 -93 5 -90 6 -88 7 -86 7 -83 8 -81 8 -79 9 -76 10 -74 10 -71 9 -69 9 -67 11 -64 11 -62 10 -60 9 -57 9 -55 11 -52 12 -50 10 -48 9 -45 9 -43 10 -41 10 -38 11 -36 8 -33 9 -31 8 -29 7 -26 8 -24 7 -22 5 -19 4 -17 3 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l1 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l4 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l3 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l7 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l3 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l7 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l2 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l8 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l5 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l8 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l10 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l6 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l6 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l10 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l3 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l7 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l6 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l4 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l2 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l2 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l3 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l1 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l7 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l5 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l1 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l5 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l5 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l2 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l5 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l3 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l2 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l1 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l0 -4" />
+</g>
+<g transform="translate(368 129) scale(0.60 0.84)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -3 -14 -5 -17 -7 -19 -7 -22 -6 -24 -6 -26 -9 -29 -8 -31 -8 -33 -8 -36 -9 -38 -9 -41 -10 -43 -8 -45 -8 -48 -10 -50 -8 -52 -9 -55 -8 -57 -7 -60 -8 -62 -9 -64 -7 -67 -8 -69 -6 -71 -7 -74 -5 -76 -6 -79 -6 -81 -4 -83 -5 -86 -3 -88 -4 -90 -2 -93 -1 -95 0 -98 2 -100 2 -100 4 -98 5 -95 5 -93 6 -90 6 -88 6 -86 7 -83 8 -81 9 -79 9 -76 10 -74 8 -71 10 -69 9 -67 10 -64 11 -62 8 -60 11 -57 11 -55 11 -52 10 -50 11 -48 8 -45 8 -43 9 -41 11 -38 11 -36 9 -33 9 -31 7 -29 8 -26 7 -24 8 -22 6 -19 5 -17 3 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l3 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l2 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l6 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l3 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l8 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l6 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l4 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l4 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l1 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l10 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l6 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l9 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l3 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l6 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l2 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l5 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l5 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l5 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l8 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l2 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l7 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l9 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l7 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l5 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l7 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l4 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l4 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l4 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l1 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l3 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l3 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l2 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l0 -4" />
+</g>
+<g transform="translate(383 128) scale(0.65 0.68)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -3 -14 -5 -17 -6 -19 -7 -22 -6 -24 -8 -26 -8 -29 -9 -31 -8 -33 -10 -36 -10 -38 -8 -41 -10 -43 -9 -45 -10 -48 -9 -50 -10 -52 -9 -55 -7 -57 -9 -60 -8 -62 -9 -64 -8 -67 -7 -69 -7 -71 -6 -74 -6 -76 -6 -79 -5 -81 -3 -83 -5 -86 -4 -88 -3 -90 -3 -93 -1 -95 -1 -98 2 -100 2 -100 4 -98 5 -95 5 -93 7 -90 6 -88 6 -86 7 -83 9 -81 9 -79 9 -76 7 -74 9 -71 8 -69 9 -67 9 -64 10 -62 11 -60 8 -57 10 -55 9 -52 8 -50 11 -48 11 -45 9 -43 11 -41 11 -38 8 -36 8 -33 10 -31 9 -29 8 -26 7 -24 7 -22 6 -19 5 -17 4 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l0 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l1 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l2 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l7 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l5 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l5 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l5 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l8 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l7 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l7 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l3 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l7 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l10 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l5 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l5 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l8 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l6 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l10 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l9 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l2 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l8 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l4 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l6 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l1 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l3 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l7 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l1 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l1 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l5 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l4 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l4 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l2 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l2 -4" />
+</g>
+<g fill="var(--tint)">
+<path d="M321 132V107L345 95 367 106V131Z" />
+<path d="M317 109L344 93H375L399 107H366L345 97Z" />
+<path d="M366 107H396V129H366Z" />
+<path d="M340 130V116Q345 106 350 116V130M326 112h5v7h-5zM355 112h5v7h-5z" />
+<path d="M349 96l16 10" />
+<path d="M352 96l16 10" />
+<path d="M355 96l16 10" />
+<path d="M358 96l16 10" />
+<path d="M361 96l16 10" />
+<path d="M364 96l16 10" />
+<path d="M367 96l16 10" />
+<path d="M370 96l16 10" />
+<path d="M370 126v-10q3 -7 6 0v10" />
+<path d="M378 126v-10q3 -7 6 0v10" />
+<path d="M386 126v-10q3 -7 6 0v10" />
+</g>
+<path d="M1 207Q81 200 154 181T281 143Q336 120 386 130T519 108V221H0Z" fill="var(--tint)" stroke="none"/>
+<path d="M5 211Q132 189 274 149T517 119" />
+<path d="M29 211Q147 192 288 153T517 125" />
+<path d="M53 211Q162 195 302 157T517 131" />
+<path d="M77 211Q177 198 316 161T517 137" />
+<path d="M101 211Q192 201 330 165T517 143" />
+<path d="M125 211Q207 204 344 169T517 149" />
+<path d="M149 211Q222 207 358 173T517 155" />
+<g transform="translate(408 151) scale(1.05 1.19)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -4 -14 -4 -17 -6 -19 -6 -22 -7 -24 -8 -26 -7 -29 -9 -31 -9 -33 -9 -36 -9 -38 -9 -41 -9 -43 -8 -45 -10 -48 -10 -50 -9 -52 -7 -55 -7 -57 -9 -60 -7 -62 -7 -64 -7 -67 -5 -69 -8 -71 -6 -74 -6 -76 -5 -79 -5 -81 -4 -83 -4 -86 -4 -88 -4 -90 -2 -93 -2 -95 0 -98 2 -100 2 -100 4 -98 5 -95 6 -93 5 -90 6 -88 6 -86 7 -83 8 -81 8 -79 8 -76 7 -74 9 -71 9 -69 10 -67 10 -64 9 -62 8 -60 9 -57 10 -55 11 -52 11 -50 11 -48 9 -45 9 -43 9 -41 9 -38 8 -36 10 -33 8 -31 8 -29 8 -26 8 -24 7 -22 6 -19 5 -17 3 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l2 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l1 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l2 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l1 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l6 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l7 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l8 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l8 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l3 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l7 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l9 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l10 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l7 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l7 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l9 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l4 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l3 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l8 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l4 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l3 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l6 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l5 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l1 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l8 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l7 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l4 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l4 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l5 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l4 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l4 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l3 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l1 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l0 -4" />
+</g>
+<g transform="translate(442 163) scale(1.30 1.55)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -4 -14 -5 -17 -6 -19 -5 -22 -7 -24 -7 -26 -7 -29 -7 -31 -8 -33 -10 -36 -7 -38 -9 -41 -9 -43 -8 -45 -9 -48 -8 -50 -8 -52 -8 -55 -7 -57 -8 -60 -9 -62 -6 -64 -6 -67 -8 -69 -6 -71 -5 -74 -5 -76 -5 -79 -5 -81 -5 -83 -5 -86 -3 -88 -3 -90 -2 -93 -2 -95 -1 -98 2 -100 2 -100 4 -98 5 -95 6 -93 5 -90 6 -88 7 -86 6 -83 7 -81 7 -79 9 -76 10 -74 10 -71 9 -69 10 -67 10 -64 8 -62 11 -60 11 -57 11 -55 11 -52 11 -50 9 -48 11 -45 9 -43 11 -41 11 -38 8 -36 8 -33 8 -31 8 -29 9 -26 7 -24 8 -22 7 -19 5 -17 4 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l3 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l4 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l4 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l1 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l1 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l3 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l2 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l3 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l4 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l6 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l8 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l7 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l8 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l8 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l9 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l3 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l6 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l3 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l4 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l7 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l8 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l5 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l1 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l8 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l6 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l1 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l2 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l5 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l3 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l2 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l2 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l1 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l1 -4" />
+</g>
+<g transform="translate(472 164) scale(0.95 1.04)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -4 -14 -4 -17 -5 -19 -6 -22 -7 -24 -7 -26 -7 -29 -7 -31 -7 -33 -7 -36 -8 -38 -10 -41 -8 -43 -8 -45 -8 -48 -7 -50 -8 -52 -8 -55 -7 -57 -9 -60 -9 -62 -9 -64 -8 -67 -6 -69 -7 -71 -6 -74 -6 -76 -5 -79 -5 -81 -4 -83 -4 -86 -4 -88 -3 -90 -3 -93 -1 -95 0 -98 2 -100 2 -100 4 -98 5 -95 5 -93 5 -90 7 -88 7 -86 8 -83 8 -81 7 -79 7 -76 9 -74 8 -71 8 -69 9 -67 11 -64 11 -62 9 -60 11 -57 9 -55 11 -52 9 -50 10 -48 9 -45 10 -43 11 -41 9 -38 11 -36 9 -33 8 -31 9 -29 9 -26 7 -24 6 -22 6 -19 4 -17 4 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l1 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l4 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l5 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l1 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l3 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l2 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l8 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l8 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l1 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l2 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l7 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l10 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l3 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l3 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l5 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l8 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l1 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l4 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l10 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l2 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l9 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l8 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l8 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l7 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l5 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l5 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l6 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l6 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l2 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l4 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l2 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l2 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l0 -4" />
+</g>
+<g transform="translate(497 159) scale(0.90 1.25)">
+<path d="M0 0V-30M-1 0V-20" />
+<path d="M0 -12 -3 -14 -5 -17 -7 -19 -6 -22 -7 -24 -7 -26 -8 -29 -7 -31 -9 -33 -8 -36 -8 -38 -9 -41 -8 -43 -10 -45 -8 -48 -8 -50 -10 -52 -7 -55 -8 -57 -9 -60 -8 -62 -7 -64 -8 -67 -6 -69 -7 -71 -7 -74 -7 -76 -5 -79 -4 -81 -5 -83 -4 -86 -4 -88 -3 -90 -2 -93 -1 -95 0 -98 2 -100 2 -100 4 -98 5 -95 6 -93 6 -90 7 -88 7 -86 8 -83 7 -81 9 -79 7 -76 7 -74 8 -71 10 -69 9 -67 10 -64 9 -62 10 -60 9 -57 9 -55 9 -52 9 -50 8 -48 11 -45 11 -43 9 -41 10 -38 9 -36 10 -33 10 -31 8 -29 9 -26 7 -24 6 -22 6 -19 6 -17 4 -14 0 -12Z" fill="var(--tint)"/>
+<path d="M0 -16l0 -6 M0 -16l0 -4" />
+<path d="M-2 -18l2 -6 M-1 -18l3 -4" />
+<path d="M-3 -20l3 -6 M-2 -20l5 -4" />
+<path d="M-4 -23l3 -6 M-2 -23l3 -4" />
+<path d="M-5 -25l4 -6 M-3 -25l4 -4" />
+<path d="M-5 -27l4 -6 M-3 -27l6 -4" />
+<path d="M-6 -30l4 -6 M-3 -30l2 -4" />
+<path d="M-6 -32l5 -6 M-4 -32l7 -4" />
+<path d="M-6 -34l5 -6 M-4 -34l1 -4" />
+<path d="M-6 -37l5 -6 M-4 -37l6 -4" />
+<path d="M-7 -39l5 -6 M-4 -39l6 -4" />
+<path d="M-7 -41l5 -6 M-4 -41l5 -4" />
+<path d="M-7 -44l5 -6 M-4 -44l7 -4" />
+<path d="M-7 -46l5 -6 M-4 -46l9 -4" />
+<path d="M-7 -48l5 -6 M-4 -48l5 -4" />
+<path d="M-7 -51l5 -6 M-4 -51l7 -4" />
+<path d="M-7 -53l5 -6 M-4 -53l3 -4" />
+<path d="M-7 -56l5 -6 M-4 -56l2 -4" />
+<path d="M-7 -58l5 -6 M-4 -58l5 -4" />
+<path d="M-7 -60l5 -6 M-4 -60l3 -4" />
+<path d="M-6 -63l5 -6 M-4 -63l7 -4" />
+<path d="M-6 -65l5 -6 M-4 -65l7 -4" />
+<path d="M-6 -67l5 -6 M-4 -67l2 -4" />
+<path d="M-6 -70l4 -6 M-3 -70l6 -4" />
+<path d="M-5 -72l4 -6 M-3 -72l1 -4" />
+<path d="M-5 -74l4 -6 M-3 -74l6 -4" />
+<path d="M-5 -77l4 -6 M-3 -77l6 -4" />
+<path d="M-4 -79l3 -6 M-3 -79l2 -4" />
+<path d="M-4 -81l3 -6 M-2 -81l6 -4" />
+<path d="M-4 -84l3 -6 M-2 -84l3 -4" />
+<path d="M-3 -86l2 -6 M-2 -86l1 -4" />
+<path d="M-3 -88l2 -6 M-1 -88l2 -4" />
+<path d="M-2 -91l1 -6 M-1 -91l2 -4" />
+<path d="M-1 -93l1 -6 M-1 -93l1 -4" />
+</g>
+<path d="M329 191q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M376 184q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M408 182q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M279 199q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M297 200q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M380 177q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M477 173q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M490 172q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M293 193q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M432 178q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M493 167q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M220 201q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M429 175q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M226 206q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M241 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M262 196q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M306 197q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M226 209q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M483 174q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M271 192q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M342 188q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M260 205q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M269 197q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M214 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M445 179q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M438 171q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M342 187q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M237 210q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M226 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M251 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M317 190q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M327 194q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M283 193q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M473 173q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M358 190q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M486 172q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M260 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M460 168q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M286 199q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M342 184q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M400 176q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M380 189q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M482 167q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M275 203q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M429 175q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M372 187q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M402 174q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M263 199q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M295 197q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M243 197q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M262 204q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M321 185q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M302 198q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M259 194q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M495 174q2 -9 6 -5q5 -9 10 -1q3 -2 7 1" />
+<path d="M150 218Q381 185 518 179" />
+<path d="M199 218Q381 189 518 187" />
+<path d="M248 218Q381 193 518 195" />
+<path d="M297 218Q381 197 518 203" />
+</svg></div><div>
 <div class="entry"><div class="label">SRND AI · July 2026 – Present</div><h3>Product &amp; Operations Intern</h3><p>I work across product development, technical troubleshooting, and brand marketing.</p></div>
 <div class="entry"><div class="label">NOAA · Summer 2027 · Upcoming</div><h3>Hollings Scholar</h3><p>I’ll spend the summer at NOAA working on satellite ground systems, with a focus on antenna services.</p></div>
 <div class="entry"><div class="label">Santa Barbara Police Department · 2024 – 2026</div><h3>Strategic Operations Intern</h3><p>I coordinated events with local businesses and community partners and contributed to digital outreach that drew more than 697,000 views in 90 days.</p></div>
